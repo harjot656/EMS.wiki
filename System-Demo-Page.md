@@ -5,4 +5,4 @@ Firstly, the user (manager) will see the login page. The user will enter the log
 
 
 #### Note: If the above image is not clearly visible you can click on the link below and see a full-sized image.
-#####Link:  [System Demo Image](https://github.com/harjot656/EMS/blob/master/System_Demo.jpg)
+[System Demo Image](https://github.com/harjot656/EMS/blob/master/System_Demo.jpg)
