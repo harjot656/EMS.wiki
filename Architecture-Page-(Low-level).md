@@ -1,1 +1,5 @@
 ![Architecture_Diagram_Low_Level](https://github.com/harjot656/EMS/blob/master/Architecture_Diagram_Low_Level.png)
+
+# Brief Description.
+The system will be a web-based application. The system will be deployed & hosted on amazon web services (AWS). The system will firebase cloud-host database  as the back end database. 
+The system will use PHP, HTML, CSS & JavaScript for developing a dynamic user interface of the application. Additionally, the system will Laravel framework for the web development. Laravel is a free, open-source PHP web framework used for the development of web applications and supports the model–view–controller architectural pattern. The system uses MVC pattern for development of the application. Controllers (files) are located in \app\Http\Controllers\ whereas the views (UI files) are located in \resources\views\ . Controllers is acting as an interface between persistence database logic (i.e. firebase) and UI components (i.e. blade.php files).
