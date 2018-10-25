@@ -1,7 +1,9 @@
 |Type of testing|Plan|
 | :---         |   ---: |
-|* Functional testing|Unit tests|
+|1. Functional testing|Unit tests|
 |Total tests||
 |Passed||
 |Failed||
-|* Back-end testing||
+|2. Back-end testing||
+|3. Usability Testing||
+|4. Interface testing||
