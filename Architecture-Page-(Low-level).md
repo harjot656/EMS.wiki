@@ -1,0 +1,1 @@
+![Architecture_Diagram_Low_Level](https://github.com/harjot656/EMS/blob/master/Architecture_Diagram_Low_Level.png)
