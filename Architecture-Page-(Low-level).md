@@ -6,8 +6,8 @@ The system will use PHP, HTML, CSS & JavaScript for developing a dynamic user in
 
 
 #### Some key view files.
-* add_attendance.blade.php is a view file that enables the user to add attendance to the system.
-* attendance.blade.php is the view file that displays the attendance of all the employees.
-* login.balde.php is the view file that allows the user to input the credentials to access the system.
-* report_view.blade.php is the view file that allows the user to make selection to create attendance report and create the report. The system than renders it to a fine .pdf format when ctrl+p (print is selected) and can be saved accordingly.
+* **add_attendance.blade.php** is a view file that enables the user to add attendance to the system.
+* **attendance.blade.php** is the view file that displays the attendance of all the employees.
+* **login.balde.php** is the view file that allows the user to input the credentials to access the system.
+* **report_view.blade.php** is the view file that allows the user to make selection to create attendance report and create the report. The system than renders it to a fine .pdf format when ctrl+p (print is selected) and can be saved accordingly.
 
