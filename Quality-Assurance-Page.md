@@ -1,7 +1,7 @@
 |Type of testing|Plan|
 | :---         |   ---: |
 |1. Functional testing|Unit tests|
-|Identified|18|
+|Identified|15|
 |Running|7|
 |Passing|4|
 |Failing|3|
