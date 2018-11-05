@@ -4,7 +4,6 @@
 |Identified|15|
 |Running|7|
 |Passing|4|
-|Failing|3|
 |2. Back-end testing||
 |3. Manual testing||
 
