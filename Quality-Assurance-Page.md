@@ -2,8 +2,8 @@
 | :---         |   ---: |
 |1. Functional testing|Identified|Running|Passing|
 ||18|16|16|
-|2. Back-end testing||
-|3. Acceptance testing||
+|2. Back-end testing||||
+|3. Acceptance testing||||
 
 
 Running Functional test. (Tilldate)
