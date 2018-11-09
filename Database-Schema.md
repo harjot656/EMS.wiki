@@ -1,2 +1,2 @@
 ### Brief Description.
-The system will be using Google firebase as the database. 
+The system will firebase cloud-host database as the back end database. Firebase base provide all the necessary functionality to build this web application. For example: authentication, security, real-time database, free of cost etc. All these advantages provided by firebase will support our web development.
