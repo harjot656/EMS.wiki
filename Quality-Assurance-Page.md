@@ -1,11 +1,9 @@
 |Type of testing|Plan|
 | :---         |   ---: |
-|1. Functional testing|Unit tests|
-|Identified|15|
-|Running|7|
-|Passing|4|
+|1. Functional testing|Identified|Running|Passing|
+||18|16|16|
 |2. Back-end testing||
-|3. Manual testing||
+|3. Acceptance testing||
 
 
 Running Functional test. (Tilldate)
