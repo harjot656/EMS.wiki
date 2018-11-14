@@ -1,6 +1,6 @@
 |Type of testing|Identified|Running|Passing|
 |---------------|----------|-------|-------|
-|1. Functional testing|18|16|16|
+|1. Functional testing|17|17|17|
 |2. Back-end testing| | | |
 |3. Acceptance testing| | | |
 
