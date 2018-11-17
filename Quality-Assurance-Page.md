@@ -6,14 +6,25 @@
 |3. Acceptance testing| 9| 9| 9|
 
 **Functional testing:** The system is completely functional tested. Functional testing was done to make sure that all the critical scenarios are working properly.
-_For Example_: Login,Logout, Edit employee, Delete employee etc.
+_For Example_: Login, Logout, Edit employee, Delete employee etc.
 
 **Back-end testing:** The system's back end is tested using two different ways
-* Unit testing: Unit testing was done to make sure all the RestAPI calls for the system are doing the required tasks. System was thoroughly tested if all the controller views are working properly. 
+* **Unit testing:** Unit testing was done to make sure all the RestAPI calls for the system are doing the required tasks. System was thoroughly tested if all the controller views are working properly. 
 _For Example_: GetReport, AddAttendance, SaveEmployee etc.
-* Schema  testing: Schema testing was done in conjunction with acceptance testing. When the user was performing in the acceptance session, all the nodes in the firebase database were checked in real-time if data is read/write properly. The system has three main nodes (tables)--admin, employee & employee_attendance and all the three nodes(table)s are reading & writing data with no errors.
+* **Schema  testing:** Schema testing was done in conjunction with acceptance testing. When the user was performing in the acceptance session, all the nodes in the firebase database were checked in real-time if data is read/write properly. The system has three main nodes (tables)--admin, employee & employee_attendance and all the three nodes(table)s are reading & writing data with no errors.
 
-**Acceptance testing:** 
+**Acceptance testing:** User acceptance sessions were held to check if all the requirements are satisfied. All the below requirement are tested and were satisfied/passed during acceptance testing sessions. 
+1. The system shall allow the user to login.
+2. The system shall allow the user to add employee.
+3. The system shall allow the user to mark-down attendance of each employee.
+4. The system shall allow the user to select criteria for generating the report of each employee.
+5. The system shall allow the user to generate report.
+6. The system shall allow the user to print the generated report.
+7. The system shall allow the user to edit employee.
+8. The system shall allow the user to delete employee.
+9. The system shall allow the user to logout.
+
+
 
 
 Running Functional test. (Tilldate)
