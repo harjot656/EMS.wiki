@@ -11,7 +11,7 @@ _For Example_: Login, Logout, Edit employee, Delete employee etc.
 **Back-end testing:** The system's back end is tested using two different ways
 * **Unit testing:** Unit testing was done to make sure all the RestAPI calls for the system are doing the required tasks. System was thoroughly tested if all the controller views are working properly. 
 _For Example_: GetReport, AddAttendance, SaveEmployee etc.
-* **Schema  testing:** Schema testing was done in conjunction with acceptance testing. When the user was performing in the acceptance session, all the nodes in the firebase database were checked in real-time if data is read/write properly. The system has three main nodes (tables)--admin, employee & employee_attendance and all the three nodes(table)s are reading & writing data with no errors.
+* **Schema  testing:** Schema testing was done in conjunction with acceptance testing. When the user was performing in the acceptance session, all the nodes in the firebase database were checked in real-time if data is read/write properly. The system has three main nodes (tables)--admin, employee & employee_attendance and all the three nodes(tables) are reading & writing data with no errors.
 
 **Acceptance testing:** User acceptance sessions were held to check if all the requirements are satisfied. All the below requirements are tested and were satisfied/passed during acceptance testing sessions. 
 1. The system shall allow the user to login.
@@ -27,3 +27,10 @@ _For Example_: GetReport, AddAttendance, SaveEmployee etc.
 ### Quality Assurance Framework
 The system is tested using PHPUnit. Laravel supports testing with PHPUnit. The system used PHPUnit to run all the unit tests & function tests.
  
+## Quality--Bug tracking.
+||Bugs Identified|Bug Resolved|
+|1 November (Code Complete)|2|2|
+|5 November (1st Acceptance Session)|5|5|   https://github.com/harjot656/EMS/blob/master/Bug_Tracking_Graph.PNG
+|9 November (2nd Acceptance Sessions)|6|4|
+|13 November |3|1|
+
