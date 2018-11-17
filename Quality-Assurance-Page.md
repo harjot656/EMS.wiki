@@ -13,7 +13,7 @@ _For Example_: Login, Logout, Edit employee, Delete employee etc.
 _For Example_: GetReport, AddAttendance, SaveEmployee etc.
 * **Schema  testing:** Schema testing was done in conjunction with acceptance testing. When the user was performing in the acceptance session, all the nodes in the firebase database were checked in real-time if data is read/write properly. The system has three main nodes (tables)--admin, employee & employee_attendance and all the three nodes(table)s are reading & writing data with no errors.
 
-**Acceptance testing:** User acceptance sessions were held to check if all the requirements are satisfied. All the below requirement are tested and were satisfied/passed during acceptance testing sessions. 
+**Acceptance testing:** User acceptance sessions were held to check if all the requirements are satisfied. All the below requirements are tested and were satisfied/passed during acceptance testing sessions. 
 1. The system shall allow the user to login.
 2. The system shall allow the user to add employee.
 3. The system shall allow the user to mark-down attendance of each employee.
@@ -24,6 +24,9 @@ _For Example_: GetReport, AddAttendance, SaveEmployee etc.
 8. The system shall allow the user to delete employee.
 9. The system shall allow the user to logout.
 
+### Quality Assurance Framework
+The system is tested using PHPUnit. Laravel supports testing with PHPUnit. The system used PHPUnit to run all the unit tests & function tests.
+ 
 
 
 
