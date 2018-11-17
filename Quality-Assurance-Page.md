@@ -27,13 +27,3 @@ _For Example_: GetReport, AddAttendance, SaveEmployee etc.
 ### Quality Assurance Framework
 The system is tested using PHPUnit. Laravel supports testing with PHPUnit. The system used PHPUnit to run all the unit tests & function tests.
  
-
-
-
-Running Functional test. (Tilldate)
-1. testLogin()
-2. testLogout()
-3. testEmployeeedit() //Add employee
-4. testGetattendance()
- 
-
