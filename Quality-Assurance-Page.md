@@ -1,3 +1,4 @@
+There system was tested with three different types of testing.
 |Type of testing|Identified|Running|Passing|
 |---------------|----------|-------|-------|
 |1. Functional testing|7|7|7|
