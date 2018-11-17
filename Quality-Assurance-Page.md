@@ -29,7 +29,7 @@ The system is tested using PHPUnit. Laravel supports testing with PHPUnit. The s
  
 ## Quality--Bug tracking.
 ||Bugs Identified|Bug Resolved|
-|---------------|----------|-------|
+|----------|----------|-------|
 |1 November (Code Complete)|2|2|
 |5 November (1st Acceptance Session)|5|5|   
 |9 November (2nd Acceptance Sessions)|6|4|
