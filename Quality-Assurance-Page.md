@@ -8,10 +8,12 @@
 **Functional testing:** The system is completely functional tested. Functional testing was done to make sure that all the critical scenarios are working properly.
 _For Example_: Login,Logout, Edit employee, Delete employee etc.
 
-**Back-end testing: ** The system's back end is tested using two different ways
+**Back-end testing:** The system's back end is tested using two different ways
 * Unit testing: Unit testing was done to make sure all the RestAPI calls for the system are doing the required tasks. System was thoroughly tested if all the controller views are working properly. 
 _For Example_: GetReport, AddAttendance, SaveEmployee etc.
-* Schema  testing: Schema testing was done in conjunction with acceptance testing. When the user was performing in the acceptance session, all the nodes in the firebase database were checked in real-time if data is read/write properly. The system has three main nodes--admin, employee & employee_attendance and all the three tables are reading&writing data with no errors.
+* Schema  testing: Schema testing was done in conjunction with acceptance testing. When the user was performing in the acceptance session, all the nodes in the firebase database were checked in real-time if data is read/write properly. The system has three main nodes (tables)--admin, employee & employee_attendance and all the three nodes(table)s are reading & writing data with no errors.
+
+**Acceptance testing:** 
 
 
 Running Functional test. (Tilldate)
