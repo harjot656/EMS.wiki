@@ -28,9 +28,9 @@ _For Example_: GetReport, AddAttendance, SaveEmployee etc.
 The system is tested using PHPUnit. Laravel supports testing with PHPUnit. The system used PHPUnit to run all the unit tests & function tests.
  
 ## Quality--Bug tracking.
-||Bugs Identified|Bug Resolved|
+||Bugs Identified|Bug Resolved|![](https://github.com/harjot656/EMS/blob/master/Bug_Tracking_Graph.PNG)
 |1 November (Code Complete)|2|2|
-|5 November (1st Acceptance Session)|5|5|   https://github.com/harjot656/EMS/blob/master/Bug_Tracking_Graph.PNG
+|5 November (1st Acceptance Session)|5|5|   
 |9 November (2nd Acceptance Sessions)|6|4|
 |13 November |3|1|
 
