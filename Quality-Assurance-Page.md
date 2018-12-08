@@ -29,7 +29,7 @@ _For Example_: GetReport, AddAttendance, SaveEmployee etc.
 
 ### Quality Assurance Framework
 The system is tested using PHPUnit. Laravel supports testing with PHPUnit. The system used PHPUnit to run all the unit tests & function tests.
-Once everything is deployed on the AWS server, the system is tested using command-line buy running the PHPUnit tests 
+Once everything is deployed on the Heroku server, the system is tested using command-line buy running the PHPUnit tests 
  
 ## Quality--Bug tracking.
 ||Bugs Identified|Bug Resolved|
