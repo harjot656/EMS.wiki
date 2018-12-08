@@ -38,5 +38,5 @@ Once everything is deployed on the AWS server, the system is tested using comman
 |5 November (1st Acceptance Session)|5|5|   
 |9 November (2nd Acceptance Sessions)|6|4|
 |13 November |3|1|
-|23 November (Final testing)|2|2|
+|23 November (Final testing)|0|2|
 ![](https://github.com/harjot656/EMS/blob/master/Bugs_Tracking_Graph.PNG)
