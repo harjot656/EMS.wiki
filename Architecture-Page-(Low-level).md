@@ -1,4 +1,4 @@
-![Architecture_Diagram_Low_Level](https://github.com/harjot656/EMS/blob/master/Architecture_Diagram_LowLevel.png)
+![Architecture_Diagram_Low_Level](https://github.com/harjot656/EMS/blob/master/Architecture_Diagram_Low_Level.png)
 
 # Brief Description.
 The system will be a web-based application. The system will be deployed & hosted on heroku. The system will firebase cloud-host database  as the back end database. 
