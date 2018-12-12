@@ -1,0 +1,3 @@
+In order to fork and run this repository on our local machine you will have to:
+1. Install Wamp Server: WampServer is a software stack for the Microsoft Windows operating system, consisting of the Apache web server, OpenSSL for SSL support, MySQL database and PHP programming language. The system is using Laravel framework for the PHP programming. So Wamp server was suitable for the system.
+2. Now you  fork/clone the repository and run it on your local windows machine.
