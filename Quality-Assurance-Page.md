@@ -41,6 +41,4 @@ Once everything is deployed on the Heroku server, the system is tested using com
 |23 November (Final testing) (Remaining Bugs)|0|2|
 ![](https://github.com/harjot656/EMS/blob/master/Bugs_Tracking_Graph.PNG)
 
-## Sample script (syntax) to run the unit tests on heroku.
-1. brew install heroku/brew/heroku                   //install s heroku on the system
-2. heroku run -a g-gtrucking ./vendor/bin/phpunit    //This will run the tests and will show the passed test as shown below 
+## Sample script (syntax) to run the unit tests on AWS.
