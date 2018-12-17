@@ -48,3 +48,4 @@ Once everything is deployed on the Heroku server, the system is tested using com
 * vendor/bin/phpunit
 
 After Running the above syntax on Cygwin64 Terminal (cmd line used for development) all the 17 test cases pass. The screen shot is shown below. 
+![](https://github.com/harjot656/EMS/blob/master/Passing_test_Screenshot_17.png)
