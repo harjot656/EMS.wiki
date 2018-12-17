@@ -42,3 +42,9 @@ Once everything is deployed on the Heroku server, the system is tested using com
 ![](https://github.com/harjot656/EMS/blob/master/Bugs_Tracking_Graph.PNG)
 
 ## Sample script (syntax) to run the unit tests on AWS.
+* cd /cygdrive/c/Users/HarjotSingh/Desktop
+* ssh -i "HarjotAwskey.pem" ec2-user@ec2-18-222-208-155.us-east-2.compute.amazonaws.com
+* cd /var/www/html/employee-management
+* vendor/bin/phpunit
+
+After Running the above syntax on Cygwin64 Terminal (cmd line used for development) all the 17 test cases pass. The screen shot is shown below. 
